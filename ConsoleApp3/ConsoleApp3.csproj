@@ -5,7 +5,7 @@
     <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
-    <StartupObject>ConsoleApp3.NewFolder.ARealChallenge</StartupObject>
+    <StartupObject>ConsoleApp3.NewFolder.aMultiplicationGame</StartupObject>
   </PropertyGroup>
 
 </Project>
